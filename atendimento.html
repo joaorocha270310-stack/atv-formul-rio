@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atendimento</title>
+</head>
+<body>
+  <header>
+        <h1>Atendimento</h1>
+  </header>
+    <main>
+        <section>
+            <h2>Formulário de Atendimento</h2>
+            <form action="" method="post" name="atendimento" id="atendimento">
+                <label for="nome">Nome Completo:</label>
+                <input type="text" name="nome" id="nome" size="50px">
+                <br><br>
+                <label for="email">Email:</label>
+                <input type="text" name="email" id="email" size="50px">
+                <br><br>
+                <label for="telefone">Telefone:</label>
+                <input type="text" name="telefone" id="telefone" size="50px">
+                <br><br>
+                <label for="tipo_de_atendimento">Tipo de Atendimento:</label><br><br>
+                <select name="tipo_de_atendimento" id="tipo_de_atendimento">
+                    <option value="duvida">Dúvida</option>
+                    <option value="reclamacao">Reclamação</option>
+                    <option value="sugestao">Sugestão</option>
+                </select>
+                <br><br>
+                <label for="prioridade">Prioridade:</label><br><br>
+                <input type="radio" name="prioridade" id="baixa" value="Baixa">Baixa
+                <input type="radio" name="prioridade" id="media" value="Média">Média
+                <input type="radio" name="prioridade" id="alta" value="Alta">Alta
+                <br><br>
+                <label for="descricao">Descrição detalhada:</label><br><br>
+                <textarea name="descricao" id="descricao" rows="5" cols="50"></textarea>
+                <br><br>
+                <ul>
+                    <li><a href="anexo">Anexo</a></li>
+                </ul> 
+                <br><br>
+                <label for="autorizacao">Autorizar Contato:</label><br><br>
+                <input type="checkbox" name="autorizacao" id="autorizacao" value="sim">Sim
+                <input type="checkbox" name="autorizacao" id="autorizacao" value="nao">Não
+                <br><br>
+                <input type="submit" name="enviar" value="Enviar">
+                <br><br>
+            </form>
+        </section>
+    </main>              
+</body>
+</html>

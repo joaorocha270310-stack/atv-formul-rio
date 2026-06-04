@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrições de Robótica</title>
+</head>
+<body>
+  <header>
+        <h1>Inscrições de Robótica</h1>
+  </header>
+    <main>
+        <section>
+            <h2>Formulário de Cadastro</h2>
+            <form action="" method="post" name="cadastro_aluno" id="cadastro_aluno">
+                <label for="nome">Nome Completo:</label>
+                <input type="text" name="nome" id="nome" size="50px">
+                <br><br>
+                <label for="email">Email Institucional:</label>
+                <input type="text" name="email" id="email" size="50px">
+                <br><br>
+                <label for="curso">Curso:</label>
+                <input type="text" name="curso" id="curso" size="50px">
+                <br><br>
+                <label for="serie_ano">Série/Ano:</label>
+                <input type="text" name="serie_ano" id="serie_ano" size="50px">
+                <br><br>
+                <label for="modalidade">Modalidade de Participação:</label>
+                <input type="radio" name="modalidade" id="olimpiada" value="Olimpíada">Olimpíada
+                <input type="radio" name="modalidade" id="projeto" value="Projeto">Projeto
+                <br><br>
+                <label for="nome_equipe">Nome da Equipe:</label>
+                <input type="text" name="nome_equipe" id="nome_equipe" size="50px">
+                <br><br>
+                <label for="quantidade">Quantidade de Integrantes:</label>
+                <input type="number" name="quantidade" id="quantidade" min="1" max="3">
+                <br><br>
+                <label for="integrantes">Lista de Integrantes:</label><br><br>
+                <textarea name="integrantes" id="integrantes" rows="5" cols="50"></textarea>
+                <br><br>
+                <label for="equipamento">Necessita de Equipamentos Especiais?</label>
+                <input type="radio" name="equipamento" id="sim" value="Sim">Sim
+                <input type="radio" name="equipamento" id="nao" value="Nao">Não
+                <br><br>
+                <ul>
+                    <li><a href="proposta_de_projeto" target="_blank">Projeto</a></li>
+                </ul>
+                <br><br>
+                <label for="termos">Termos de Regulamento:</label><br><br>
+                <input type="checkbox" name="termos" value="Aceito os termos de regulamento">Aceito os termos de regulamento
+                <br><br>
+                <input type="submit" name="enviar" value="Enviar"><br><br>
+                <input type="reset" name="limpar" value="Limpar">
+            </form> 
+        </section>
+    </main>      
+</body>
+</html>

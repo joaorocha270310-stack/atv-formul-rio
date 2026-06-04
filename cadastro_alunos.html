@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Alunos</title>
+</head>
+<body>
+  <header>
+        <h1>Cadastro de Alunos</h1>
+  </header>
+    <main>
+        <section>
+            <h2>Formulário de Cadastro</h2>
+            <form action="" method="post" name="cadastro_aluno" id="cadastro_aluno">
+                <label for="nome_aluno">Nome Completo do Aluno:</label>
+                <input type="text" name="nome_aluno" id="nome_aluno" size="50px">
+                <br><br>
+                <label for="email">Email:</label>
+                <input type="text" name="email" id="email" size="50px">
+                <br><br>
+                <label for="senha">Senha:</label>
+                <input type="password" name="senha" id="senha">
+                <br><br>
+                <label for="confirmacao_senha">Confirmar Senha:</label>
+                <input type="password" name="confirmacao_senha" id="confirmacao_senha">
+                <br><br>
+                <label for="data_nascimento">Data de Nascimento:</label>
+                <input type="date" name="data_nascimento" id="data_nascimento">
+                <br><br>
+                <label for="genero">Gênero:</label>
+                <input type="radio" name="genero" id="masculino" value="Masculino">Masculino
+                <input type="radio" name="genero" id="feminino" value="Feminino">Feminino
+                <br><br>
+                <label for="termos">Termos de uso:</label><br><br>
+                <input type="checkbox" name="termos" value="Aceito os termos de uso">Aceito os termos de uso
+                <br><br>
+                <input type="submit" name="enviar" value="Enviar"><br><br>
+                <input type="reset" name="limpar" value="Limpar">
+            </form>
+        </section>
+    </main>
+</body>
+</html>
